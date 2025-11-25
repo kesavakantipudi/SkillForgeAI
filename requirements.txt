@@ -1,0 +1,30 @@
+Flask
+flask-cors
+gunicorn
+
+# Firebase
+firebase-admin
+google-cloud-storage
+
+# Google Gemini AI
+google-generativeai
+
+# Speech Recognition
+SpeechRecognition
+pydub
+gTTS
+
+# Resume Processing
+PyPDF2
+python-docx
+docx2txt
+
+# Web Scraping
+beautifulsoup4
+requests
+selenium
+lxml
+
+# Utilities
+python-dotenv
+Pillow
